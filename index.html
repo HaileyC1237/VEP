@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=6.0">
+<title>V.E.P Dashboard</title>
+<style>
+  
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+  background-color:#f2f2f2
+}
+
+
+.sidebar {
+    width: 200px;
+    background-color: #0d47a1;
+    color: white;
+    height: 100vh;    
+  position:fixed;
+    top: 0;
+    left: 0;
+    padding: 20px;
+}
+
+.right-panel h2 {
+    text-align: center;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 5px;
+  
+}
+
+.sidebar a:hover {
+    background-color: #1565c0;
+}
+
+
+.main {
+    margin-left: 725px; 
+    padding: 70px;
+    background-color: #f2f2f2;
+    justify-content: center; /* Centers items horizontally */
+  flex:1;
+  
+    
+}
+
+.header {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+
+.search-box input {
+    width: 700px;
+    padding: 8px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+}
+
+
+.video {
+    
+    margin: 20px 0;
+}
+
+.video img {
+    width: 400%;
+    max-width: 700px;
+    border-radius: 10px;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    width: 200px;
+}
+
+
+.right-panel {
+    width: 250px;
+    background-color: #0d47a1;
+    color: white;
+    padding: 20px;
+  height: 100%; /* Full-height: remove this if you want "auto" height */
+  position: fixed; /* Fixed Sidebar (stay in place on scroll) */
+   top: 0; /* Stay at the top */
+  right: 0;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="sidebar">
+    <h2>V.E.P</h2>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#statistics">Statistics</a>
+    <a href="#report">Report</a>
+    <a href="#notification">Notification</a>
+    <a href="#settings">Settings</a>
+    <a href="#logout">Logout</a>
+    <a href="#news">Daily News</a>
+    <a href="#account">Account</a>
+  
+</div>
+
+<div class="main">
+
+    <div class="header">V.E.P Veterinary Experience Program</div>
+
+    <div class="search-box">
+        <input type="text" placeholder="Search here...">
+    </div>
+
+    <h3>What is V.E.P?</h3>
+
+    <div class="video">
+    <iframe width="700" height="400" 
+        src="https://www.youtube.com/embed/sxnA-qHGTeM?si=K5iiGbZr1XXwFX2I&amp;controls=0"
+
+        title="VEP Video"
+        frameborder="0"
+        allowfullscreen>
+    </iframe>
+</div>
+
+    <div class="cards">
+        <div class="card">
+    <h4>Meet the Staff</h4>
+
+    <img src="staff.jpg" alt="Staff Members">
+
+    <p>View our veterinary team.</p>
+</div>
+<div class="card">
+    <h4>Virtual Tour</h4>
+
+    <iframe src="https://www.youtube.com/embed/VIDEO_ID" 
+            frameborder="0" 
+            allowfullscreen>
+    </iframe>
+
+</div>
+        
+            <div class="card">
+    <h4>Student Reviews</h4>
+
+    <img src="students.jpg" alt="Student Reviews">
+
+    <p>See what students are saying.</p>
+</div>
+    </div>
+
+</div>
+
+<div class="right-panel">
+    <h3>About Us</h3>
+    <p>
+        The Veterinary Experience Program at Cash College is committed to preparing students to become highly skilled veterinary technicians who are ready for the workforce. Our hands-on curriculum, led by industry experts, blends practical clinical skills with academic rigor. We are dedicated to cultivating professionalism, compassion, and the technical proficiency required to be valuable members of any veterinary team.
+    </p>
+</div>
+
+</body>
+</html>
